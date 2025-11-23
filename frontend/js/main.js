@@ -27,7 +27,7 @@ const App = () => {
     const [currentInterviewData, setCurrentInterviewData] = useState(null);
     const [theme, setTheme] = useState('dark');
     // Hardcoded key for user session as requested, now global
-    const [apiKey, setApiKey] = useState('user-session-api-key');
+    const [apiKey, setApiKey] = useState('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');
 
     // Initialize theme from body class or local storage
     useEffect(() => {
