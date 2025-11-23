@@ -27,7 +27,8 @@ const App = () => {
     const [currentInterviewData, setCurrentInterviewData] = useState(null);
     const [theme, setTheme] = useState('dark');
     // Hardcoded key for user session as requested, now global
-    const [apiKey, setApiKey] = useState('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');
+    const [apiKey, setApiKey] = useState('API_KEY');
+    const [selectedVoice, setSelectedVoice] = useState(null);
 
     // Initialize theme from body class or local storage
     useEffect(() => {
@@ -63,7 +64,7 @@ const App = () => {
 
     const startInterview = (config) => {
         // Merge setup config with global apiKey
-        setInterviewConfig({ ...interviewConfig, ...config, apiKey });
+        setInterviewConfig({ ...interviewConfig, ...config, apiKey, selectedVoice });
         setCurrentInterviewData({
             startTime: new Date(),
             messages: [],
@@ -133,6 +134,8 @@ const App = () => {
                 setTheme: setTheme,
                 apiKey: apiKey,
                 setApiKey: setApiKey,
+                selectedVoice: selectedVoice,
+                setSelectedVoice: setSelectedVoice,
                 onBack: () => navigateTo('landing')
             }),
             currentView === 'interview' && React.createElement(Interview, {

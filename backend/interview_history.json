@@ -1,5 +1,65 @@
 [
   {
+    "role": "Engineering Intern",
+    "date": "2025-11-23T17:28:29.566Z",
+    "score": 85,
+    "feedback": "{\n    \"score\": 85,\n    \"communication\": 90,\n    \"technical\": 80,\n    \"strengths\": [\"Strong technical knowledge in web development\", \"Experience with various technologies and frameworks\"],\n    \"improvements\": [\"Provide more specific examples in responses\", \"Practice explaining technical concepts in a more detailed manner\"],\n    \"takeaway\": \"The candidate demonstrated good communication skills and a solid technical foundation in web development. They have experience with a variety of technologies and frameworks, which is a strength. However, they could improve by providing more specific examples in their responses and practicing explaining technical concepts in a more detailed manner. Overall, the candidate shows potential and with some refinement, could be a valuable asset as an Engineering Intern.\"\n}"
+  },
+  {
+    "role": "Engineering Intern",
+    "date": "2025-11-23T17:23:58.220Z",
+    "score": 85,
+    "feedback": "{\n    \"score\": 85,\n    \"communication\": 90,\n    \"technical\": 80,\n    \"strengths\": [\"Strong understanding of web application development\", \"Experience with building full-stack applications\"],\n    \"improvements\": [\"Provide more specific details in technical explanations\", \"Expand on the challenges faced during projects\"],\n    \"takeaway\": \"The candidate demonstrated a good understanding of web application development and experience with full-stack applications. They effectively explained the separation of frontend and backend in their Instagram clone project but could improve by providing more specific technical details in their explanations and expanding on the challenges faced during their projects.\"\n}"
+  },
+  {
+    "role": "Engineering Intern",
+    "date": "2025-11-23T17:19:27.674Z",
+    "score": 85,
+    "feedback": "{\n    \"score\": 85,\n    \"communication\": 90,\n    \"technical\": 80,\n    \"strengths\": [\"Strong technical skills in programming and web development\", \"Experience with various technologies and frameworks like MERN stack, React, Node.js\"],\n    \"improvements\": [\"Could improve on providing more detailed explanations during technical discussions\", \"May benefit from more hands-on experience with version control systems like Git\"],\n    \"takeaway\": \"Overall, the candidate demonstrates solid technical knowledge and experience in web development. Their communication skills are strong, and they have a good grasp of various programming languages and frameworks. To further enhance their profile, they could focus on providing more detailed explanations during technical discussions and gaining hands-on experience with version control systems like Git. With their current skills and experience, they would be a valuable addition to the engineering team as an intern.\"\n}"
+  },
+  {
+    "role": "Engineering Intern",
+    "date": "2025-11-23T17:11:08.625Z",
+    "score": 85,
+    "feedback": "{\n    \"score\": 85,\n    \"communication\": 90,\n    \"technical\": 80,\n    \"strengths\": [\"Strong technical skills in web development\", \"Good problem-solving abilities\"],\n    \"improvements\": [\"Could improve on providing more detailed explanations\", \"Expand knowledge on version control systems like Git\"],\n    \"takeaway\": \"The candidate demonstrated strong technical skills in web development, especially in projects like the Rock-Paper-Scissors game and the Instagram clone. Their problem-solving abilities were evident in the way they tackled challenges in their projects. However, there is room for improvement in providing more detailed explanations and expanding their knowledge on version control systems like Git. Overall, the candidate shows great potential for the Engineering Intern position.\"\n}"
+  },
+  {
+    "role": "Engineering Intern",
+    "date": "2025-11-23T16:13:53.829Z",
+    "score": 75,
+    "feedback": "{\n    \"score\": 75,\n    \"communication\": 70,\n    \"technical\": 80,\n    \"strengths\": [\"Strong understanding of programming fundamentals\", \"Experience with JavaScript, Python, or Java\"],\n    \"improvements\": [\"Improvement in communication skills\", \"Need to provide more detailed examples in projects\"],\n    \"takeaway\": \"Overall, the candidate shows a strong technical foundation with experience in relevant programming languages. However, there is room for improvement in communication skills and providing more detailed examples in projects. The candidate should work on articulating their thoughts clearly and in more depth during technical discussions. With some refinement, the candidate has the potential to excel in the role of a Software Engineering Intern.\"\n}"
+  },
+  {
+    "role": "Software Engineering Intern",
+    "date": "2025-11-23T16:11:34.863Z",
+    "score": 85,
+    "feedback": "{\n    \"score\": 85,\n    \"communication\": 90,\n    \"technical\": 80,\n    \"strengths\": [\"Strong academic performance\", \"Involvement in extracurricular activities and internships\"],\n    \"improvements\": [\"Provide more specific examples during technical questions\", \"Deepen understanding of certain technologies\"],\n    \"takeaway\": \"The candidate has shown strong academic performance with a high CGPA and active involvement in extracurricular activities and internships. Their communication skills are excellent, especially in discussing their achievements. However, they could improve by providing more specific examples during technical questions and deepening their understanding of certain technologies. Overall, the candidate shows great potential and a willingness to learn and grow in a software engineering role.\"\n}"
+  },
+  {
+    "role": "Engineering Intern",
+    "date": "2025-11-23T14:27:42.448Z",
+    "score": 85,
+    "feedback": "{\n    \"score\": 85,\n    \"communication\": 90,\n    \"technical\": 80,\n    \"strengths\": [\"Clear communication\", \"Ability to discuss technical projects in detail\"],\n    \"improvements\": [\"More in-depth technical knowledge\", \"Ability to handle more challenging technical questions\"],\n    \"takeaway\": \"Overall, the candidate demonstrated strong communication skills and a good understanding of their past projects. They were able to discuss technical concepts in detail, but there is room for improvement in deeper technical knowledge and handling more challenging questions. The candidate should focus on expanding their technical knowledge and being prepared for more complex technical discussions in future interviews.\"\n}"
+  },
+  {
+    "role": "Engineering Intern",
+    "date": "2025-11-23T13:27:32.508Z",
+    "score": 85,
+    "feedback": "{\n    \"score\": 85,\n    \"communication\": 90,\n    \"technical\": 80,\n    \"strengths\": [\"Strong communication skills\", \"Experience with relevant technologies and tools\"],\n    \"improvements\": [\"More detailed explanations on technical projects\", \"Provide specific examples for problem-solving abilities\"],\n    \"takeaway\": \"The candidate demonstrated strong communication skills and a good understanding of relevant technologies and tools. They should work on providing more detailed explanations of their technical projects and provide specific examples of their problem-solving abilities to further enhance their interview performance.\"\n}"
+  },
+  {
+    "role": "Engineering Intern",
+    "date": "2025-11-23T13:18:04.256Z",
+    "score": 85,
+    "feedback": "{\n    \"score\": 85,\n    \"communication\": 90,\n    \"technical\": 80,\n    \"strengths\": [\"Strong communication skills\", \"Solid technical knowledge in Python and Java\"],\n    \"improvements\": [\"Could provide more specific examples in responses\", \"Could elaborate more on project details\"],\n    \"takeaway\": \"Sai Prasad demonstrated strong communication skills and a good understanding of machine learning concepts. However, there is room for improvement in providing more specific examples in responses and elaborating further on project details. Overall, Sai Prasad shows promise in technical knowledge and communication abilities.\"\n}"
+  },
+  {
+    "role": "Engineering Intern",
+    "date": "2025-11-23T13:07:02.948Z",
+    "score": 85,
+    "feedback": "{\n    \"score\": 85,\n    \"communication\": 90,\n    \"technical\": 80,\n    \"strengths\": [\"Strong technical skills in AI and ML\", \"Experience in training AI models across domains\"],\n    \"improvements\": [\"Could provide more specific examples of challenges faced in AI training\", \"May benefit from deeper explanations of technical concepts\"],\n    \"takeaway\": \"Madari demonstrated strong communication skills and a solid understanding of AI and ML concepts during the interview. They effectively elaborated on their experience training AI models across different domains. However, Madari could improve by providing more specific examples of challenges faced during AI training and deepening their explanations of technical concepts. Overall, Madari's technical skills and experience make them a strong candidate for the Engineering Intern position.\"\n}"
+  },
+  {
     "role": "agentic ai",
     "date": "2025-11-23T07:04:05.751Z",
     "score": 85,

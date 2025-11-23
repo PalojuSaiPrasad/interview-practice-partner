@@ -57,7 +57,9 @@ const Interview = ({ config, onEnd }) => {
         Step 5: PROJECT DEEP DIVE: Ask specifically about a project they mentioned. "Tell me more about [Project Name]. How did you implement [Feature]?" or "What was the most challenging technical decision in that project?". Cross-check their answers.
         Step 6: Continue with other questions based on the job description.
         
-        Remember: Only ask for an introduction ONCE. If they don't know an answer, help them or move on. Don't forget to grill them on their projects!` };
+        Remember: Only ask for an introduction ONCE. If they don't know an answer, help them or move on. Don't forget to grill them on their projects!
+        
+        IMPORTANT: Before asking "Can you introduce yourself?", CHECK THE CONVERSATION HISTORY. If the user has already spoken about themselves or if the interview is already in progress, DO NOT ask for an introduction again. Move directly to the next technical or behavioral question.` };
     };
 
     const [messages, setMessages] = useState([getSystemPrompt()]);
@@ -98,6 +100,14 @@ const Interview = ({ config, onEnd }) => {
                 if ('speechSynthesis' in window) {
                     window.speechSynthesis.cancel();
                     const warning = new SpeechSynthesisUtterance("Please don't leave the interview. Focus is important.");
+                    // Set voice if selected
+                    if (config.selectedVoice) {
+                        const voices = window.speechSynthesis.getVoices();
+                        const voice = voices.find(v => v.name === config.selectedVoice);
+                        if (voice) {
+                            warning.voice = voice;
+                        }
+                    }
                     window.speechSynthesis.speak(warning);
                 }
                 // Use a small timeout to avoid false positives during window resizing/moving
@@ -162,6 +172,15 @@ const Interview = ({ config, onEnd }) => {
             window.speechSynthesis.cancel();
             const utterance = new SpeechSynthesisUtterance(text);
 
+            // Set voice if selected
+            if (config.selectedVoice) {
+                const voices = window.speechSynthesis.getVoices();
+                const voice = voices.find(v => v.name === config.selectedVoice);
+                if (voice) {
+                    utterance.voice = voice;
+                }
+            }
+
             // Auto-listen after speaking finishes
             utterance.onend = () => {
                 if (recognitionRef.current && !isListening) {
@@ -221,6 +240,16 @@ const Interview = ({ config, onEnd }) => {
                 // Speak confirmation and end
                 if (config.mode === 'voice') {
                     const utterance = new SpeechSynthesisUtterance("Okay, ending the interview now. Generating your feedback.");
+
+                    // Set voice if selected
+                    if (config.selectedVoice) {
+                        const voices = window.speechSynthesis.getVoices();
+                        const voice = voices.find(v => v.name === config.selectedVoice);
+                        if (voice) {
+                            utterance.voice = voice;
+                        }
+                    }
+
                     utterance.onend = () => {
                         handleEndInterview();
                     };
@@ -250,7 +279,7 @@ const Interview = ({ config, onEnd }) => {
             // If it's the first trigger, we just want the greeting, we don't send "Start the interview" as user message visibly
             // But we MUST send a user message to the API to trigger a response, especially with large system prompts (resume)
             const contextMessages = isSystemTrigger
-                ? [...messages, { role: 'user', content: "Please start the interview." }]
+                ? [...messages, { role: 'user', content: "The interview is starting now. Please greet the candidate and ask the first question (Introduction)." }]
                 : newMessages;
 
             const response = await generateInterviewResponse(contextMessages, config.apiKey);
