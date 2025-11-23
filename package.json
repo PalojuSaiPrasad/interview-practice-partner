@@ -1,0 +1,26 @@
+{
+  "name": "interview_practice_partner",
+  "version": "1.0.0",
+  "description": "This is a personal project I developed to help practice for technical interviews. It is an AI-powered application that simulates a real interview environment, allowing me to practice answering questions verbally and receiving feedback on my performance.",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    
+    "start": "node index.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "devDependencies": {
+    "@types/node": "^24.10.1",
+    "ts-node": "^10.9.2",
+    "ts-node-dev": "^2.0.0",
+    "typescript": "^5.9.3"
+  },
+  "dependencies": {
+    "next": "^16.0.3",
+    "react": "^19.2.0",
+    "react-dom": "^19.2.0"
+  }
+}
